@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-29T05:53:09.179Z",
+  "generatedAt": "2026-11-29T19:39:28.119Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -3538,6 +3538,17 @@
           ]
         }
       ]
+    },
+    "160": {
+      "contentHash": "455db10f23df89a6ac32eeb41d2921acb56b1ac838dfda7c7498e52f69f4419c",
+      "topics": [
+        {
+          "id": "love-and-mercy",
+          "score": 2.809
+        }
+      ],
+      "topicSource": "clef",
+      "related": []
     }
   }
 }
