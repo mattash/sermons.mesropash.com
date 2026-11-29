@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-29T19:39:28.119Z",
+  "generatedAt": "2026-11-29T19:44:26.632Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -502,20 +502,20 @@
           ]
         },
         {
+          "archiveId": 23,
+          "contentHash": "967893095bdae01bcbff0771d9e55e0b819e15ad3f041b5167cc0c050c2bda24",
+          "score": 2.295725,
+          "sharedTopics": [
+            "humility"
+          ]
+        },
+        {
           "archiveId": 37,
           "contentHash": "07b5fb063f81d65ce9fe4660548ccbd44200b07383287662b86065cb1e39a2ec",
           "score": 2.2188,
           "sharedTopics": [
             "humility",
             "saints-and-tradition"
-          ]
-        },
-        {
-          "archiveId": 3,
-          "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
-          "score": 2.1611000000000002,
-          "sharedTopics": [
-            "humility"
           ]
         }
       ]
@@ -600,20 +600,20 @@
           ]
         },
         {
-          "archiveId": 32,
-          "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
-          "score": 2.3983,
-          "sharedTopics": [
-            "repentance"
-          ]
-        },
-        {
           "archiveId": 68,
           "contentHash": "722e89b5f8bf15cf5530c460ae54166efb7e158b56f060dc683ff078388fa136",
           "score": 2.11985,
           "sharedTopics": [
             "repentance",
             "love-and-mercy"
+          ]
+        },
+        {
+          "archiveId": 34,
+          "contentHash": "f281031c7647d36378d31e2df2855eb4c3be82c3de4d843943117bc2b0465968",
+          "score": 2.0873,
+          "sharedTopics": [
+            "repentance"
           ]
         }
       ]
@@ -834,19 +834,19 @@
           ]
         },
         {
-          "archiveId": 116,
-          "contentHash": "7c35cbb9ff91a23ef5e75b196016a1fbad9d698d14fa73460f990ac53fb8a6af",
-          "score": 2.3713,
+          "archiveId": 162,
+          "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+          "score": 2.3817,
           "sharedTopics": [
             "judgment-and-eternity"
           ]
         },
         {
-          "archiveId": 100,
-          "contentHash": "ac65816a9435dcbad207906bd22c64bf4b9e210726fee31ba8e41353c5e674ac",
-          "score": 2.1915250000000004,
+          "archiveId": 116,
+          "contentHash": "7c35cbb9ff91a23ef5e75b196016a1fbad9d698d14fa73460f990ac53fb8a6af",
+          "score": 2.3713,
           "sharedTopics": [
-            "peace-and-anxiety"
+            "judgment-and-eternity"
           ]
         }
       ]
@@ -2162,6 +2162,14 @@
           ]
         },
         {
+          "archiveId": 162,
+          "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+          "score": 2.462825,
+          "sharedTopics": [
+            "judgment-and-eternity"
+          ]
+        },
+        {
           "archiveId": 95,
           "contentHash": "fa4e778180d0783c4436dcaa62592ebe1a7047ead8a4a9d14254dc5eb5cb601b",
           "score": 2.09465,
@@ -2284,6 +2292,14 @@
           "archiveId": 104,
           "contentHash": "dc5fda2a89f449a1a3c76d9ade19ea32a515c4798c6fb82f77606df1a08d991d",
           "score": 2.4658250000000006,
+          "sharedTopics": [
+            "stewardship"
+          ]
+        },
+        {
+          "archiveId": 162,
+          "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+          "score": 2.3101499999999997,
           "sharedTopics": [
             "stewardship"
           ]
@@ -2528,6 +2544,14 @@
       "topicSource": "clef",
       "related": [
         {
+          "archiveId": 162,
+          "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+          "score": 2.585125,
+          "sharedTopics": [
+            "judgment-and-eternity"
+          ]
+        },
+        {
           "archiveId": 46,
           "contentHash": "34f51951ae10f4eba6f896ae01deea464193748a31f759ef2882e63c1354c8c4",
           "score": 2.275575,
@@ -2547,14 +2571,6 @@
           "archiveId": 72,
           "contentHash": "500c1254418d4fb6746c8bff6d79dc6dba0199478a4db2eba1b49e3c6b3ff7e8",
           "score": 2.09465,
-          "sharedTopics": [
-            "judgment-and-eternity"
-          ]
-        },
-        {
-          "archiveId": 9,
-          "contentHash": "d8b9e6fec0c67d60bfe1a925abe292d748bccceb34a529f40626067d4f3f0739",
-          "score": 2.076975,
           "sharedTopics": [
             "judgment-and-eternity"
           ]
@@ -2782,6 +2798,14 @@
       "topicSource": "clef",
       "related": [
         {
+          "archiveId": 57,
+          "contentHash": "d18f32c319e9301eb70f93f74697e9f37c8676188c213f14b1e5f1ee232b56e0",
+          "score": 2.093075,
+          "sharedTopics": [
+            "humility"
+          ]
+        },
+        {
           "archiveId": 23,
           "contentHash": "967893095bdae01bcbff0771d9e55e0b819e15ad3f041b5167cc0c050c2bda24",
           "score": 2.077875,
@@ -2828,20 +2852,20 @@
           ]
         },
         {
-          "archiveId": 77,
-          "contentHash": "3582975f18a500e3fe04464021b3dfac9af86f92313d2a74465384cd706cce17",
-          "score": 2.4658250000000006,
-          "sharedTopics": [
-            "stewardship"
-          ]
-        },
-        {
           "archiveId": 124,
           "contentHash": "0172006f3a040bcb0d0ea09848f8e6a631a70abba1bf6ccabd5175b4370262ad",
           "score": 2.2313,
           "sharedTopics": [
             "stewardship",
             "service"
+          ]
+        },
+        {
+          "archiveId": 162,
+          "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+          "score": 2.143675,
+          "sharedTopics": [
+            "stewardship"
           ]
         },
         {
@@ -3479,14 +3503,6 @@
           "sharedTopics": [
             "stewardship"
           ]
-        },
-        {
-          "archiveId": 104,
-          "contentHash": "dc5fda2a89f449a1a3c76d9ade19ea32a515c4798c6fb82f77606df1a08d991d",
-          "score": 2.2676749999999997,
-          "sharedTopics": [
-            "stewardship"
-          ]
         }
       ]
     },
@@ -3513,6 +3529,15 @@
           ]
         },
         {
+          "archiveId": 161,
+          "contentHash": "58b1205fb7521ae00aab51e70f1366a5e783962a7dc3d00f8dc0fc32f5300e41",
+          "score": 2.6388249999999998,
+          "sharedTopics": [
+            "repentance",
+            "spiritual-growth"
+          ]
+        },
+        {
           "archiveId": 32,
           "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
           "score": 2.40185,
@@ -3527,15 +3552,6 @@
           "sharedTopics": [
             "repentance"
           ]
-        },
-        {
-          "archiveId": 34,
-          "contentHash": "f281031c7647d36378d31e2df2855eb4c3be82c3de4d843943117bc2b0465968",
-          "score": 2.2347499999999996,
-          "sharedTopics": [
-            "repentance",
-            "spiritual-growth"
-          ]
         }
       ]
     },
@@ -3549,6 +3565,95 @@
       ],
       "topicSource": "clef",
       "related": []
+    },
+    "161": {
+      "contentHash": "58b1205fb7521ae00aab51e70f1366a5e783962a7dc3d00f8dc0fc32f5300e41",
+      "topics": [
+        {
+          "id": "spiritual-growth",
+          "score": 2.3156
+        },
+        {
+          "id": "repentance",
+          "score": 2.0402
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 156,
+          "contentHash": "1d2e4f5ccd61690d71d43605a129eaeb08fd4159cfc13da1c7b714cfb04d4328",
+          "score": 2.6388249999999998,
+          "sharedTopics": [
+            "spiritual-growth",
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 32,
+          "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
+          "score": 2.302375,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 119,
+          "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
+          "score": 2.205125,
+          "sharedTopics": [
+            "repentance"
+          ]
+        }
+      ]
+    },
+    "162": {
+      "contentHash": "83d9eeae8f35356a36e9c082e83ed143099752e279f8751640361bc360a60b49",
+      "topics": [
+        {
+          "id": "stewardship",
+          "score": 2.5759
+        },
+        {
+          "id": "judgment-and-eternity",
+          "score": 2.3793
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 95,
+          "contentHash": "fa4e778180d0783c4436dcaa62592ebe1a7047ead8a4a9d14254dc5eb5cb601b",
+          "score": 2.585125,
+          "sharedTopics": [
+            "judgment-and-eternity"
+          ]
+        },
+        {
+          "archiveId": 28,
+          "contentHash": "4ec51a02baf0fb7dd7fa504754e004b095c19dc7ca8594455603cc0513b28ef3",
+          "score": 2.3817,
+          "sharedTopics": [
+            "judgment-and-eternity"
+          ]
+        },
+        {
+          "archiveId": 77,
+          "contentHash": "3582975f18a500e3fe04464021b3dfac9af86f92313d2a74465384cd706cce17",
+          "score": 2.3101499999999997,
+          "sharedTopics": [
+            "stewardship"
+          ]
+        },
+        {
+          "archiveId": 104,
+          "contentHash": "dc5fda2a89f449a1a3c76d9ade19ea32a515c4798c6fb82f77606df1a08d991d",
+          "score": 2.143675,
+          "sharedTopics": [
+            "stewardship"
+          ]
+        }
+      ]
     }
   }
 }
