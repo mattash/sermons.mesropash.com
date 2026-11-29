@@ -2,7 +2,7 @@
 archiveId: 156
 sermonDate: "2022-12-04"
 title: "The Cross Within and the Fig Tree"
-preacher: "Unknown"
+preacher: "Fr. Mesrop Ash"
 language: "English and Armenian"
 theme: "In a children's message, the preacher explains sin as falling short of who we are meant to be and tells of an Armenian sculptor who reveals the cross already hidden in a block of stone. He then retells the parable of the barren fig tree as an allegory of God's covenant and Christ's mercy, encouraging repentance and the discovery of the holiness within."
 scriptureReference: "Luke 13:6–9"
