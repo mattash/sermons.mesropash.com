@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-25T00:12:02.845Z",
+  "generatedAt": "2026-11-29T05:53:09.179Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -583,6 +583,14 @@
       "topicSource": "clef",
       "related": [
         {
+          "archiveId": 156,
+          "contentHash": "1d2e4f5ccd61690d71d43605a129eaeb08fd4159cfc13da1c7b714cfb04d4328",
+          "score": 2.6430750000000005,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
           "archiveId": 74,
           "contentHash": "296b4ab1ab2a5fd466c66ee450d16629fa1e2051e63c97c04c330f8a3dcdb9f3",
           "score": 2.492625,
@@ -595,14 +603,6 @@
           "archiveId": 32,
           "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
           "score": 2.3983,
-          "sharedTopics": [
-            "repentance"
-          ]
-        },
-        {
-          "archiveId": 119,
-          "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
-          "score": 2.2751,
           "sharedTopics": [
             "repentance"
           ]
@@ -1042,6 +1042,15 @@
       "topicSource": "clef",
       "related": [
         {
+          "archiveId": 156,
+          "contentHash": "1d2e4f5ccd61690d71d43605a129eaeb08fd4159cfc13da1c7b714cfb04d4328",
+          "score": 2.2347499999999996,
+          "sharedTopics": [
+            "spiritual-growth",
+            "repentance"
+          ]
+        },
+        {
           "archiveId": 119,
           "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
           "score": 2.186375,
@@ -1053,14 +1062,6 @@
           "archiveId": 32,
           "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
           "score": 2.161225,
-          "sharedTopics": [
-            "repentance"
-          ]
-        },
-        {
-          "archiveId": 21,
-          "contentHash": "990d346eec6e2686bd2f6676cc0c1778a7592f54f42d120307f670d231356856",
-          "score": 2.0873,
           "sharedTopics": [
             "repentance"
           ]
@@ -2664,7 +2665,16 @@
         }
       ],
       "topicSource": "clef",
-      "related": []
+      "related": [
+        {
+          "archiveId": 156,
+          "contentHash": "1d2e4f5ccd61690d71d43605a129eaeb08fd4159cfc13da1c7b714cfb04d4328",
+          "score": 2.0766999999999998,
+          "sharedTopics": [
+            "spiritual-growth"
+          ]
+        }
+      ]
     },
     "100": {
       "contentHash": "ac65816a9435dcbad207906bd22c64bf4b9e210726fee31ba8e41353c5e674ac",
@@ -3476,6 +3486,55 @@
           "score": 2.2676749999999997,
           "sharedTopics": [
             "stewardship"
+          ]
+        }
+      ]
+    },
+    "156": {
+      "contentHash": "1d2e4f5ccd61690d71d43605a129eaeb08fd4159cfc13da1c7b714cfb04d4328",
+      "topics": [
+        {
+          "id": "repentance",
+          "score": 2.4837
+        },
+        {
+          "id": "spiritual-growth",
+          "score": 2.2729
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 21,
+          "contentHash": "990d346eec6e2686bd2f6676cc0c1778a7592f54f42d120307f670d231356856",
+          "score": 2.6430750000000005,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 32,
+          "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
+          "score": 2.40185,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 119,
+          "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
+          "score": 2.353125,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 34,
+          "contentHash": "f281031c7647d36378d31e2df2855eb4c3be82c3de4d843943117bc2b0465968",
+          "score": 2.2347499999999996,
+          "sharedTopics": [
+            "repentance",
+            "spiritual-growth"
           ]
         }
       ]

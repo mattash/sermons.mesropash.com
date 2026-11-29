@@ -4,7 +4,7 @@
   "passageVersion": "1",
   "generationModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
   "verificationModel": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-25T00:12:12.930Z",
+  "generatedAt": "2026-11-29T05:53:16.996Z",
   "sermons": {
     "3": {
       "contentHash": "35a1157903cf22049b5bc11b63be02fae66f2e5fa52af77d20e81e9a7b2a668e",
@@ -2239,6 +2239,31 @@
         {
           "text": "What we have is enough if we put priorities right.",
           "passageId": "passage-7a6fed26f8179304"
+        }
+      ]
+    },
+    "156": {
+      "contentHash": "0eeb99a021dfac1fb266fce83e9e357bc5e6d36eeb4de1c8e7f89497fb643c92",
+      "points": [
+        {
+          "text": "God watches over us all the time.",
+          "passageId": "passage-83c265f6fc452bba"
+        },
+        {
+          "text": "Sin is when we fall short.",
+          "passageId": "passage-b81497eac03ad7dd"
+        },
+        {
+          "text": "We try to remove sin to reveal holiness.",
+          "passageId": "passage-17c56ba89a8c06da"
+        },
+        {
+          "text": "Jesus shows mercy to mankind.",
+          "passageId": "passage-6632f24d75987a1e"
+        },
+        {
+          "text": "There's always time to repent.",
+          "passageId": "passage-85b2406a759d8b1d"
         }
       ]
     }
