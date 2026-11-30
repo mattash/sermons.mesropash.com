@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-29T19:44:26.632Z",
+  "generatedAt": "2026-11-30T07:45:07.195Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -157,6 +157,14 @@
       "topicSource": "clef",
       "related": [
         {
+          "archiveId": 159,
+          "contentHash": "945c3caede678e0011c6dca226f0dd40345ef7d60883e676d0cdab8e81a2bf1b",
+          "score": 2.189625,
+          "sharedTopics": [
+            "resurrection"
+          ]
+        },
+        {
           "archiveId": 10,
           "contentHash": "c9f42265e064c56b9f78efe9d2141986de8937481830c1290e4432c81379d419",
           "score": 2.1818999999999997,
@@ -264,16 +272,7 @@
         }
       ],
       "topicSource": "clef",
-      "related": [
-        {
-          "archiveId": 10,
-          "contentHash": "c9f42265e064c56b9f78efe9d2141986de8937481830c1290e4432c81379d419",
-          "score": 2.12425,
-          "sharedTopics": [
-            "resurrection"
-          ]
-        }
-      ]
+      "related": []
     },
     "12": {
       "contentHash": "4fbc879ecc5e12151982dd7f51ab65c115b87522d2935bb75a44c2ee47fbbbe2",
@@ -1620,6 +1619,14 @@
       ],
       "topicSource": "clef",
       "related": [
+        {
+          "archiveId": 159,
+          "contentHash": "945c3caede678e0011c6dca226f0dd40345ef7d60883e676d0cdab8e81a2bf1b",
+          "score": 2.12905,
+          "sharedTopics": [
+            "resurrection"
+          ]
+        },
         {
           "archiveId": 91,
           "contentHash": "a358a639f3a1f2bc618cb37546f5a7fb409aa6d43f5a0102b0b5209950eeacb5",
@@ -3551,6 +3558,34 @@
           "score": 2.353125,
           "sharedTopics": [
             "repentance"
+          ]
+        }
+      ]
+    },
+    "159": {
+      "contentHash": "945c3caede678e0011c6dca226f0dd40345ef7d60883e676d0cdab8e81a2bf1b",
+      "topics": [
+        {
+          "id": "resurrection",
+          "score": 2.8599
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 8,
+          "contentHash": "5c3834c9906b4dfbabb27cb01619fad2afafdf11347b72014d4f7fed24b25c93",
+          "score": 2.189625,
+          "sharedTopics": [
+            "resurrection"
+          ]
+        },
+        {
+          "archiveId": 55,
+          "contentHash": "b4116e756dc5a30d9a4357e2377697af2b9032ccddde49372ac2aab270813c97",
+          "score": 2.12905,
+          "sharedTopics": [
+            "resurrection"
           ]
         }
       ]
