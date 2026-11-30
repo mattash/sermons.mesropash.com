@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-30T07:47:56.728Z",
+  "generatedAt": "2026-11-30T14:16:41.701Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -38,14 +38,6 @@
           "score": 2.490675,
           "sharedTopics": [
             "humility"
-          ]
-        },
-        {
-          "archiveId": 46,
-          "contentHash": "34f51951ae10f4eba6f896ae01deea464193748a31f759ef2882e63c1354c8c4",
-          "score": 2.1948,
-          "sharedTopics": [
-            "discernment"
           ]
         },
         {
@@ -100,14 +92,6 @@
           "archiveId": 46,
           "contentHash": "34f51951ae10f4eba6f896ae01deea464193748a31f759ef2882e63c1354c8c4",
           "score": 2.4690250000000002,
-          "sharedTopics": [
-            "discernment"
-          ]
-        },
-        {
-          "archiveId": 51,
-          "contentHash": "907d0c0240ea4786386837173a20dfcf7aaa3d9131b719663ce86ea1945e5562",
-          "score": 2.2795,
           "sharedTopics": [
             "discernment"
           ]
@@ -501,20 +485,20 @@
           ]
         },
         {
-          "archiveId": 23,
-          "contentHash": "967893095bdae01bcbff0771d9e55e0b819e15ad3f041b5167cc0c050c2bda24",
-          "score": 2.295725,
-          "sharedTopics": [
-            "humility"
-          ]
-        },
-        {
           "archiveId": 37,
           "contentHash": "07b5fb063f81d65ce9fe4660548ccbd44200b07383287662b86065cb1e39a2ec",
           "score": 2.2188,
           "sharedTopics": [
             "humility",
             "saints-and-tradition"
+          ]
+        },
+        {
+          "archiveId": 3,
+          "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
+          "score": 2.1611000000000002,
+          "sharedTopics": [
+            "humility"
           ]
         }
       ]
@@ -1079,14 +1063,6 @@
       "topicSource": "clef",
       "related": [
         {
-          "archiveId": 110,
-          "contentHash": "161914ef09811be6fdf3113f2eceb3791f98936b0a96babcb11f605d4ec3d505",
-          "score": 2.4293500000000003,
-          "sharedTopics": [
-            "cross-and-sacrifice"
-          ]
-        },
-        {
           "archiveId": 6,
           "contentHash": "16bae9b0b4e6936b025cea0813e52c61fec85ef78679d8211539cda7574a49f1",
           "score": 2.239175,
@@ -1338,14 +1314,6 @@
           "sharedTopics": [
             "judgment-and-eternity"
           ]
-        },
-        {
-          "archiveId": 3,
-          "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
-          "score": 2.1948,
-          "sharedTopics": [
-            "discernment"
-          ]
         }
       ]
     },
@@ -1516,14 +1484,6 @@
           "score": 2.3295,
           "sharedTopics": [
             "christ-revealed"
-          ]
-        },
-        {
-          "archiveId": 5,
-          "contentHash": "09c690b0ac13734c77cedb8f96300b6ef4c1fc96fa337d7edb66c9667d5c9546",
-          "score": 2.2795,
-          "sharedTopics": [
-            "discernment"
           ]
         },
         {
@@ -2405,6 +2365,14 @@
       ],
       "topicSource": "clef",
       "related": [
+        {
+          "archiveId": 119,
+          "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
+          "score": 2.6088249999999995,
+          "sharedTopics": [
+            "forgiveness"
+          ]
+        },
         {
           "archiveId": 32,
           "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
@@ -3724,6 +3692,21 @@
           ]
         }
       ]
+    },
+    "165": {
+      "contentHash": "b75c11a231e818d62f0d74e0843b9db4ca9cc3b9e26195a80b6d627a93f33a89",
+      "topics": [
+        {
+          "id": "cross-and-sacrifice",
+          "score": 2.6238
+        },
+        {
+          "id": "discernment",
+          "score": 2.5565
+        }
+      ],
+      "topicSource": "clef",
+      "related": []
     }
   }
 }
