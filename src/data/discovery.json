@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-30T07:45:07.195Z",
+  "generatedAt": "2026-11-30T07:47:56.728Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -599,20 +599,21 @@
           ]
         },
         {
+          "archiveId": 158,
+          "contentHash": "0d7cf99df548dc0cb0399d991036b8a8cef2bc0f759e777faa37a98f27c41352",
+          "score": 2.147925,
+          "sharedTopics": [
+            "repentance",
+            "gratitude"
+          ]
+        },
+        {
           "archiveId": 68,
           "contentHash": "722e89b5f8bf15cf5530c460ae54166efb7e158b56f060dc683ff078388fa136",
           "score": 2.11985,
           "sharedTopics": [
             "repentance",
             "love-and-mercy"
-          ]
-        },
-        {
-          "archiveId": 34,
-          "contentHash": "f281031c7647d36378d31e2df2855eb4c3be82c3de4d843943117bc2b0465968",
-          "score": 2.0873,
-          "sharedTopics": [
-            "repentance"
           ]
         }
       ]
@@ -1046,14 +1047,6 @@
           "score": 2.2347499999999996,
           "sharedTopics": [
             "spiritual-growth",
-            "repentance"
-          ]
-        },
-        {
-          "archiveId": 119,
-          "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
-          "score": 2.186375,
-          "sharedTopics": [
             "repentance"
           ]
         },
@@ -3553,11 +3546,53 @@
           ]
         },
         {
+          "archiveId": 34,
+          "contentHash": "f281031c7647d36378d31e2df2855eb4c3be82c3de4d843943117bc2b0465968",
+          "score": 2.2347499999999996,
+          "sharedTopics": [
+            "repentance",
+            "spiritual-growth"
+          ]
+        }
+      ]
+    },
+    "158": {
+      "contentHash": "0d7cf99df548dc0cb0399d991036b8a8cef2bc0f759e777faa37a98f27c41352",
+      "topics": [
+        {
+          "id": "repentance",
+          "score": 2.8494
+        },
+        {
+          "id": "gratitude",
+          "score": 2.2371
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
           "archiveId": 119,
           "contentHash": "a28b14fc9933344c1d492a51d6852e7c2c5962d6532c4a9a70067da97a1fd1ab",
-          "score": 2.353125,
+          "score": 2.256325,
           "sharedTopics": [
             "repentance"
+          ]
+        },
+        {
+          "archiveId": 32,
+          "contentHash": "9c0e6c41e1360669231c94e625bae929e078d8f75f442a08edbf9514870a87d5",
+          "score": 2.213425,
+          "sharedTopics": [
+            "repentance"
+          ]
+        },
+        {
+          "archiveId": 21,
+          "contentHash": "990d346eec6e2686bd2f6676cc0c1778a7592f54f42d120307f670d231356856",
+          "score": 2.147925,
+          "sharedTopics": [
+            "repentance",
+            "gratitude"
           ]
         }
       ]
