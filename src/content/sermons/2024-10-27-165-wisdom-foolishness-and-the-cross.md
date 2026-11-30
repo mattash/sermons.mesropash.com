@@ -2,7 +2,7 @@
 archiveId: 165
 sermonDate: "2024-10-27"
 title: "Wisdom, Foolishness, and the Cross"
-preacher: "Unknown"
+preacher: "Fr. Mesrop Ash"
 language: "English, with Armenian phrases"
 theme: "A story about a resourceful driver in Armenia leads the preacher to reflect on the difference between wisdom and foolishness. Drawing on St. Paul’s teaching about the cross, he urges listeners to remain grounded in Christian faith amid conflicting messages, and finds a personal affirmation of that faith in the words “as for us” from the Doxology of St. Gregory."
 scriptureReference: "1 Corinthians 1:18"
