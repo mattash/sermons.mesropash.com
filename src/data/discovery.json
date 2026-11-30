@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-30T14:16:41.701Z",
+  "generatedAt": "2026-11-30T19:22:58.124Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -112,14 +112,6 @@
       ],
       "topicSource": "clef",
       "related": [
-        {
-          "archiveId": 110,
-          "contentHash": "161914ef09811be6fdf3113f2eceb3791f98936b0a96babcb11f605d4ec3d505",
-          "score": 2.167125,
-          "sharedTopics": [
-            "cross-and-sacrifice"
-          ]
-        },
         {
           "archiveId": 47,
           "contentHash": "1a50b06f7bec2cba8c4d0bc57f97cbb80769e2f1b4e8c5f3f13308946a800836",
@@ -710,9 +702,9 @@
           ]
         },
         {
-          "archiveId": 64,
-          "contentHash": "851888c42067fd64c05992f128246d8f03d2f2dea5dff4053c7331387b4ffa0b",
-          "score": 2.0114,
+          "archiveId": 131,
+          "contentHash": "8ea82ad4b81a463820935f653acad0aa4ed5068e9ca477e9055fd8f5f2655afc",
+          "score": 2.035275,
           "sharedTopics": [
             "discipleship"
           ]
@@ -1336,6 +1328,14 @@
           ]
         },
         {
+          "archiveId": 123,
+          "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+          "score": 2.0127500000000005,
+          "sharedTopics": [
+            "cross-and-sacrifice"
+          ]
+        },
+        {
           "archiveId": 82,
           "contentHash": "43255889ceacc95ea1b688af469dd124af1b352a535671d2bd952f9812dee7e6",
           "score": 2.003975,
@@ -1799,7 +1799,16 @@
         }
       ],
       "topicSource": "clef",
-      "related": []
+      "related": [
+        {
+          "archiveId": 123,
+          "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+          "score": 2.228625,
+          "sharedTopics": [
+            "cross-and-sacrifice"
+          ]
+        }
+      ]
     },
     "64": {
       "contentHash": "851888c42067fd64c05992f128246d8f03d2f2dea5dff4053c7331387b4ffa0b",
@@ -2301,17 +2310,17 @@
           ]
         },
         {
-          "archiveId": 52,
-          "contentHash": "6ebf6048c41bb472a9d2cf3d642de636cb53d463a5780daf0d2d81a177c05e9e",
-          "score": 2.126325,
+          "archiveId": 123,
+          "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+          "score": 2.2935250000000003,
           "sharedTopics": [
             "stewardship"
           ]
         },
         {
-          "archiveId": 104,
-          "contentHash": "dc5fda2a89f449a1a3c76d9ade19ea32a515c4798c6fb82f77606df1a08d991d",
-          "score": 2.094725,
+          "archiveId": 52,
+          "contentHash": "6ebf6048c41bb472a9d2cf3d642de636cb53d463a5780daf0d2d81a177c05e9e",
+          "score": 2.126325,
           "sharedTopics": [
             "stewardship"
           ]
@@ -2892,9 +2901,9 @@
           ]
         },
         {
-          "archiveId": 77,
-          "contentHash": "3582975f18a500e3fe04464021b3dfac9af86f92313d2a74465384cd706cce17",
-          "score": 2.2464250000000003,
+          "archiveId": 123,
+          "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+          "score": 2.4408250000000002,
           "sharedTopics": [
             "stewardship"
           ]
@@ -2946,6 +2955,14 @@
       ],
       "topicSource": "clef",
       "related": [
+        {
+          "archiveId": 123,
+          "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+          "score": 2.17885,
+          "sharedTopics": [
+            "cross-and-sacrifice"
+          ]
+        },
         {
           "archiveId": 6,
           "contentHash": "16bae9b0b4e6936b025cea0813e52c61fec85ef78679d8211539cda7574a49f1",
@@ -3179,6 +3196,55 @@
       "topicSource": "clef",
       "related": []
     },
+    "123": {
+      "contentHash": "988801566dc3d4b8b2f3f52a868c929ebd29a661573f6893aa6015b2776c7e82",
+      "topics": [
+        {
+          "id": "cross-and-sacrifice",
+          "score": 2.9059
+        },
+        {
+          "id": "stewardship",
+          "score": 2.1617
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 106,
+          "contentHash": "2d488576fb48d1ef38b1c4528f7732a542be35710caaa631223e7313b3b15ba4",
+          "score": 2.4408250000000002,
+          "sharedTopics": [
+            "stewardship"
+          ]
+        },
+        {
+          "archiveId": 81,
+          "contentHash": "a2d087fa02916ebc5c0ec510c641949d927ed0ff9b1ff63a512411d7f5b9ea96",
+          "score": 2.2935250000000003,
+          "sharedTopics": [
+            "stewardship"
+          ]
+        },
+        {
+          "archiveId": 47,
+          "contentHash": "1a50b06f7bec2cba8c4d0bc57f97cbb80769e2f1b4e8c5f3f13308946a800836",
+          "score": 2.0127500000000005,
+          "sharedTopics": [
+            "cross-and-sacrifice"
+          ]
+        },
+        {
+          "archiveId": 124,
+          "contentHash": "0172006f3a040bcb0d0ea09848f8e6a631a70abba1bf6ccabd5175b4370262ad",
+          "score": 2.011775,
+          "sharedTopics": [
+            "cross-and-sacrifice",
+            "stewardship"
+          ]
+        }
+      ]
+    },
     "124": {
       "contentHash": "0172006f3a040bcb0d0ea09848f8e6a631a70abba1bf6ccabd5175b4370262ad",
       "topics": [
@@ -3312,6 +3378,34 @@
       ],
       "topicSource": "clef",
       "related": []
+    },
+    "131": {
+      "contentHash": "8ea82ad4b81a463820935f653acad0aa4ed5068e9ca477e9055fd8f5f2655afc",
+      "topics": [
+        {
+          "id": "resurrection",
+          "score": 2.6364
+        },
+        {
+          "id": "discipleship",
+          "score": 2.6263
+        },
+        {
+          "id": "service",
+          "score": 2.513
+        }
+      ],
+      "topicSource": "clef",
+      "related": [
+        {
+          "archiveId": 24,
+          "contentHash": "5bd15bf168cd0dd37a267a7caaa3c68a345223257f09440b99e748ea26b5dcfb",
+          "score": 2.035275,
+          "sharedTopics": [
+            "discipleship"
+          ]
+        }
+      ]
     },
     "134": {
       "contentHash": "8e0f0a566859f69b668f8ff948a1edf0f293619b499808aff216b1cd583c68c6",
@@ -3673,14 +3767,6 @@
           "score": 2.3817,
           "sharedTopics": [
             "judgment-and-eternity"
-          ]
-        },
-        {
-          "archiveId": 77,
-          "contentHash": "3582975f18a500e3fe04464021b3dfac9af86f92313d2a74465384cd706cce17",
-          "score": 2.3101499999999997,
-          "sharedTopics": [
-            "stewardship"
           ]
         },
         {
