@@ -15,7 +15,9 @@
     "sync:sermons": "node scripts/sync-sermons.mjs",
     "sync:check": "node scripts/sync-sermons.mjs --check",
     "discovery:refresh": "node --experimental-strip-types scripts/refresh-discovery.mjs",
-    "navigators:refresh": "node --experimental-strip-types scripts/refresh-navigators.mjs"
+    "navigators:refresh": "node --experimental-strip-types scripts/refresh-navigators.mjs",
+    "sync:local": "bash scripts/sync-local.sh",
+    "verify:published": "node scripts/verify-published.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",

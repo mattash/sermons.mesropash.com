@@ -3,6 +3,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 import { publicSermonText, publicTopicTags } from "./sermon-content.mjs";
+import { fileName } from "./sermon-filename.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const contentDirectory = path.join(projectRoot, "src", "content", "sermons");
@@ -26,22 +27,6 @@ function optionalNumber(value) {
 
 function yaml(value) {
   return JSON.stringify(value);
-}
-
-function fileSlug(value) {
-  const normalized = String(value)
-    .normalize("NFKD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "")
-    .slice(0, 88);
-  return normalized || "sermon";
-}
-
-function fileName(sermon) {
-  const date = optionalString(sermon.sermonDate) ?? optionalString(sermon.sourceVideo?.date) ?? "undated";
-  return `${date}-${sermon.id}-${fileSlug(sermon.title)}.md`;
 }
 
 function safeMarkdownText(value) {
@@ -96,14 +81,27 @@ function markdownFor(sermon) {
   return `${frontmatter.join("\n")}${safeMarkdownText(sermon.text)}\n`;
 }
 
-async function fetchJson(url) {
-  const response = await fetch(url, {
-    headers: { Accept: "application/json", "User-Agent": "sermons-mesropash-sync/1.0" }
-  });
-  if (!response.ok) {
-    throw new Error(`Request failed (${response.status}) for ${url}`);
+async function fetchJson(url, attempts = 4) {
+  const headers = { Accept: "application/json", "User-Agent": "sermons-mesropash-sync/1.0" };
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      const response = await fetch(url, { headers });
+      if (!response.ok) {
+        throw new Error(`Request failed (${response.status}) for ${url}`);
+      }
+      return await response.json();
+    } catch (error) {
+      lastError = error;
+      if (attempt === attempts) break;
+      const delaySeconds = 2 ** (attempt - 1);
+      console.warn(
+        `Attempt ${attempt}/${attempts} failed for ${url}: ${error.message}. Retrying in ${delaySeconds}s.`,
+      );
+      await new Promise((resolve) => setTimeout(resolve, delaySeconds * 1000));
+    }
   }
-  return response.json();
+  throw lastError;
 }
 
 async function mapWithConcurrency(items, limit, worker) {
