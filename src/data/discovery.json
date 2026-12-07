@@ -3,7 +3,7 @@
   "taxonomyVersion": "1",
   "promptVersion": "1",
   "model": "@cf/cloudflare/clef",
-  "generatedAt": "2026-11-30T19:22:58.124Z",
+  "generatedAt": "2026-12-07T18:28:19.840Z",
   "sermons": {
     "3": {
       "contentHash": "f17722f3557e87c8b33fb346c26207dc5c6dc0cc2bf370461a4f5ea1672d76ef",
@@ -3791,6 +3791,12 @@
           "score": 2.5565
         }
       ],
+      "topicSource": "clef",
+      "related": []
+    },
+    "170": {
+      "contentHash": "612615c7d585a59ff5a55084b3c0a810bfae32e462efa498a81f889945c23194",
+      "topics": [],
       "topicSource": "clef",
       "related": []
     }
